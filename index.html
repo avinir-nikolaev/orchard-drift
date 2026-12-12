@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orchard Drift · Avinir Nikolaev</title>
+<meta name="description" content="A 3D orchard that grows while you are away.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a111f;color:#d3e1f7;font:15px system-ui;display:grid;grid-template-rows:1fr auto;height:100dvh}
+main{position:relative;min-height:0}canvas{position:absolute;width:100%;height:100%;outline:none;touch-action:none}
+footer{padding:15px 5%;border-top:1px solid #1a2b43;display:flex;justify-content:space-between;gap:1rem;font-size:14px}
+a{color:#53e7cc;text-underline-offset:4px}output{position:absolute;inset:0;place-content:center;text-align:center;background:#0a111f;color:#ffad55}output:not([hidden]){display:grid}
+</style>
+<main><canvas id="unity-canvas" tabindex="0" aria-label="Orchard Drift. Click left to harvest or right to grow. Drag to orbit."></canvas><output>Loading Orchard Drift…</output></main>
+<footer><a href="https://github.com/avinir-nikolaev">Avinir Nikolaev</a><span>Drag to orbit</span><a href="https://github.com/avinir-nikolaev/orchard-drift">Source on GitHub ↗</a></footer>
+<script src="Build/orchard-web.loader.js?v=2"></script>
+<script>
+const statusLine=document.querySelector('output'),canvas=document.querySelector('canvas');
+createUnityInstance(canvas,{
+ dataUrl:"Build/orchard-web.data?v=2", frameworkUrl:"Build/orchard-web.framework.js", codeUrl:"Build/orchard-web.wasm?v=2",
+ streamingAssetsUrl:"StreamingAssets", companyName:"Avinir Nikolaev", productName:"Orchard Drift",productVersion:"1.0",
+ devicePixelRatio:Math.min(window.devicePixelRatio,1.5)
+},p=>statusLine.textContent="Loading Orchard Drift  ·  "+Math.round(100*p)+"%")
+.then(()=>{statusLine.hidden=true;canvas.focus()})
+.catch(()=>{statusLine.textContent="Could not load the game. Check WebGL 2 support and reload."});
+</script>
+</html>
+
