@@ -1,5 +1,7 @@
 using Drift;
 using System;
+using System.IO;
+using System.Text.Json;
 
 static class VoyageChecks
 {
@@ -36,6 +38,30 @@ static class VoyageChecks
         route.orders = new[]{4};
         try { Voyage.Begin(route); throw new Exception("invalid route accepted"); }
         catch (ArgumentException) { }
+        var json = new JsonSerializerOptions { IncludeFields = true };
+        foreach (var name in new[]{"gale","lagoon"})
+        {
+            var path = Path.Combine(AppContext.BaseDirectory,"Routes",name+".json");
+            var rules = JsonSerializer.Deserialize<Route>(File.ReadAllText(path),json);
+            for (int seed=0; seed<32; seed++)
+            {
+                var a = Voyage.Begin(rules);
+                var b = Voyage.Begin(rules);
+                var rng = new Random(seed);
+                while (!a.finished)
+                {
+                    var red = (Move)rng.Next(4);
+                    var white = (Move)rng.Next(4);
+                    a.Step(rules,red,white);
+                    b.Step(rules,red,white);
+                    Assert(a.tick <= rules.duration * Voyage.Hz, "round length");
+                    Assert(a.score >= a.delivered*100 && a.score <= a.delivered*500, "score bounds");
+                    Assert(Array.TrueForAll(a.position,p => p >= 0 && p < 8), "pier bounds");
+                    Assert(Array.TrueForAll(a.bank,n => n >= 0), "stock cannot be negative");
+                }
+                Assert(JsonSerializer.Serialize(a,json) == JsonSerializer.Serialize(b,json), "replay drift");
+            }
+        }
         Console.WriteLine("Voyage checks passed");
     }
     static void Assert(bool ok,string name) { if (!ok) throw new Exception(name); }

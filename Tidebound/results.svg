@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 680" width="1040" height="680" font-family="Arial,sans-serif"><rect width="1040" height="680" rx="26" fill="#09182c"/>
+<text x="48" y="57" font-size="23" fill="#71e6d0">TIDEBOUND     /     2,048 FISH     /     720 SAMPLES PER METHOD</text>
+<text x="48" y="123" font-size="46" fill="#f7fbff">49.33× faster median ECS update</text>
+<text x="48" y="183" font-size="26" fill="#f7fbff">ECS median</text>
+<text x="48" y="221" font-size="22" fill="#ffb574">All pairs</text>
+<rect x="202" y="203" width="622.00" height="19" rx="6" fill="#ffb574"/>
+<text x="846" y="221" font-size="23" fill="#ffb574">21.566 ms</text>
+<text x="48" y="261" font-size="22" fill="#58dfc5">Grid</text>
+<rect x="202" y="243" width="12.61" height="19" rx="6" fill="#58dfc5"/>
+<text x="846" y="261" font-size="23" fill="#58dfc5">0.437 ms</text>
+<text x="48" y="334" font-size="26" fill="#f7fbff">Render-inclusive P95</text>
+<text x="48" y="372" font-size="22" fill="#ffb574">All pairs</text>
+<rect x="202" y="354" width="622.00" height="19" rx="6" fill="#ffb574"/>
+<text x="846" y="372" font-size="23" fill="#ffb574">27.574 ms</text>
+<text x="48" y="412" font-size="22" fill="#58dfc5">Grid</text>
+<rect x="202" y="394" width="90.36" height="19" rx="6" fill="#58dfc5"/>
+<text x="846" y="412" font-size="23" fill="#58dfc5">4.006 ms</text>
+<text x="48" y="485" font-size="26" fill="#f7fbff">Peak allocated memory</text>
+<text x="48" y="523" font-size="22" fill="#ffb574">All pairs</text>
+<rect x="202" y="505" width="622.00" height="19" rx="6" fill="#ffb574"/>
+<text x="846" y="523" font-size="23" fill="#ffb574">268.2 MiB</text>
+<text x="48" y="563" font-size="22" fill="#58dfc5">Grid</text>
+<rect x="202" y="545" width="621.85" height="19" rx="6" fill="#58dfc5"/>
+<text x="846" y="563" font-size="23" fill="#58dfc5">268.2 MiB</text>
+<text x="48" y="643" font-size="21" fill="#b7cada">Windows   /   1280 × 720 offscreen   /   One scale per pair   /   Lower is better</text>
+</svg>

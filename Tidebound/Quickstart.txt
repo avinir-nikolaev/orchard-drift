@@ -1,0 +1,30 @@
+TIDEBOUND  /  Orchard Drift
+Windows x64  /  Unity 6
+
+Extract the entire ZIP, then launch Tidebound.exe. Keep the Data folder beside it.
+The game starts in shared-keyboard mode. No sign-in or internet is needed.
+
+RED       A / D to sail one stop, E to load or unload
+WHITE     Left / Right arrows to sail, Space to load or unload
+HOST      H to wait for a guest, J to join the host on this computer
+LOCAL     L to disconnect and return to shared-keyboard play
+ROUTES    Tab switches Lagoon and Gale. R restarts the current route.
+
+Start with Lagoon. On the red boat press D, E, A, E, leaving about half
+a second between presses. This picks up an apple and takes it to the dock.
+Both white beacons accept deliveries. The boats share a warehouse.
+
+Red = apple, green = pear, purple = plum.
+Slate = regrowing, black = closed by the tide.
+Match the requested cargo before the timer runs out to build a multiplier.
+After three orders, both boats gain a shorter movement cooldown.
+
+For two PCs on a trusted private network, use the host's private IPv4 address
+on both computers. Replace 192.168.1.20 below with that address.
+Host    Tidebound.exe -crew host -address 192.168.1.20
+Guest   Tidebound.exe -crew join -address 192.168.1.20
+The host accepts one guest on TCP 42861. The connection has no authentication
+or encryption. Use only on a trusted network. There is no public matchmaking.
+
+Source and measurements
+https://github.com/avinir-nikolaev/orchard-drift/tree/main/Tidebound

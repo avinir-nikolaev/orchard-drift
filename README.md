@@ -1,4 +1,25 @@
-# Orchard Drift
+# Orchard Drift · two Unity games
+
+## Tidebound · two-player harbour
+
+[**Get the Windows build**](https://github.com/avinir-nikolaev/orchard-drift/releases/tag/tidebound-v1.0.0) · [Co-op controls and architecture](Tidebound/) · [Benchmark data](Tidebound/runs.md)
+
+[![Tidebound · two crews trading around the island](Tidebound/frame.png)](Tidebound/)
+
+Share a keyboard or connect two Windows players over TCP. Race the tide, coordinate deliveries and build a scoring streak across two Addressables routes.
+
+A separate Unity Entities simulation tracks 2,048 fish. Replacing all-pairs neighbour queries with a spatial grid reduced the median ECS update from **21.566 ms to 0.437 ms** in a controlled Windows player test.
+
+<details>
+<summary>Compare both implementations and memory use</summary>
+
+![Six matched runs with 720 measured samples per variant](Tidebound/results.svg)
+
+[Read the protocol](Tidebound/#before-and-after) · [Download raw CSV](Tidebound/comparison.csv) · [Inspect both algorithms](Assets/Shoal.cs)
+
+</details>
+
+## Orchard Drift · single-player island
 
 [**Play the WebGL build**](https://avinir-nikolaev.github.io/orchard-drift/) · [Frame timings and memory](Bench/) · [Growth model](Assets/Core/Orchard.cs)
 
