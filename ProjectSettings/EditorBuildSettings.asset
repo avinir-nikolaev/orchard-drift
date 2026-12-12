@@ -8,4 +8,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Drift.unity
     guid: 625ea010d016add4aabc487fad071789
-  m_configObjects: {}
+  - enabled: 1
+    path: Assets/Tidebound.unity
+    guid: f8704f7120471a440bfab9f95cf7ec4a
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 0c1e7c5194ce5034abae2b4ba22bfd5f, type: 2}

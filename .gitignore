@@ -10,3 +10,8 @@ Builds/
 *.csproj.user
 *.sln
 .DS_Store
+
+/Assets/AddressableAssetsData/Windows/
+/Assets/AddressableAssetsData/Windows.meta
+/ServerData/
+/Assets/StreamingAssets/aa/
