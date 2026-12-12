@@ -4,6 +4,9 @@
     "com.unity.modules.imgui": "1.0.0",
     "com.unity.modules.imageconversion": "1.0.0",
     "com.unity.modules.assetbundle": "1.0.0",
-    "com.unity.modules.jsonserialize": "1.0.0"
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.entities": "1.4.8",
+    "com.unity.addressables": "2.11.2",
+    "com.unity.modules.unitywebrequestassetbundle": "1.0.0"
   }
 }

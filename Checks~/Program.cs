@@ -1,6 +1,7 @@
 using Drift;
 using System;
 
+VoyageChecks.Run();
 var clock = new FakeClock { Seconds = 1000 };
 var disk = new MemoryStore();
 var game = new Orchard(clock, disk, 6);
@@ -31,3 +32,4 @@ sealed class MemoryStore : IStore
     public Snapshot Read() => Saved?.Copy();
     public void Write(Snapshot value) => Saved = value;
 }
+

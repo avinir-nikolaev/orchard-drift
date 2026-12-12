@@ -1,0 +1,25 @@
+{
+  "title": "Lagoon",
+  "duration": 120,
+  "regrow": 6,
+  "deadline": 18,
+  "quota": 8,
+  "ports": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3
+  ],
+  "orders": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    3
+  ]
+}
