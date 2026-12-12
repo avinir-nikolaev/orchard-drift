@@ -1,0 +1,4 @@
+NVIDIA GeForce RTX 3060
+13th Gen Intel(R) Core(TM) i5-13400F
+1920x1080
+6000.6.3f1

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 800" width="1040" height="800" font-family="Arial,sans-serif"><rect width="1040" height="800" rx="24" fill="#0c192e"/>
+<text x="40" y="55" fill="#83f6da" font-size="24">ORCHARD DRIFT    /    WINDOWS PLAYER</text>
+<text x="40" y="93" fill="#eef6ff" font-size="22">Offscreen render throughput   ·   900 frames per run   ·   VSync off</text>
+<text x="44" y="153" fill="#66eed1" font-size="28">1280x720</text>
+<text x="44" y="217" fill="#eef6ff" font-size="42">1,656 FPS</text>
+<text x="44" y="255" fill="#eef6ff" font-size="21">P95 frame time   0.927 ms</text>
+<text x="44" y="303" fill="#a8bbd0" font-size="18">FPS   /   0–3000   ·   30 frames per bar</text>
+<rect x="44" y="384.49" width="10" height="63.51" fill="#66eed1"/>
+<rect x="58" y="389.45" width="10" height="58.55" fill="#66eed1"/>
+<rect x="72" y="383.45" width="10" height="64.55" fill="#66eed1"/>
+<rect x="86" y="382.07" width="10" height="65.93" fill="#66eed1"/>
+<rect x="100" y="382.03" width="10" height="65.97" fill="#66eed1"/>
+<rect x="114" y="381.37" width="10" height="66.63" fill="#66eed1"/>
+<rect x="128" y="381.03" width="10" height="66.97" fill="#66eed1"/>
+<rect x="142" y="382.99" width="10" height="65.01" fill="#66eed1"/>
+<rect x="156" y="377.11" width="10" height="70.89" fill="#66eed1"/>
+<rect x="170" y="379.46" width="10" height="68.54" fill="#66eed1"/>
+<rect x="184" y="377.64" width="10" height="70.36" fill="#66eed1"/>
+<rect x="198" y="376.06" width="10" height="71.94" fill="#66eed1"/>
+<rect x="212" y="387.22" width="10" height="60.78" fill="#66eed1"/>
+<rect x="226" y="376.94" width="10" height="71.06" fill="#66eed1"/>
+<rect x="240" y="376.49" width="10" height="71.51" fill="#66eed1"/>
+<rect x="254" y="375.32" width="10" height="72.68" fill="#66eed1"/>
+<rect x="268" y="375.28" width="10" height="72.72" fill="#66eed1"/>
+<rect x="282" y="373.56" width="10" height="74.44" fill="#66eed1"/>
+<rect x="296" y="375.67" width="10" height="72.33" fill="#66eed1"/>
+<rect x="310" y="377.79" width="10" height="70.21" fill="#66eed1"/>
+<rect x="324" y="375.79" width="10" height="72.21" fill="#66eed1"/>
+<rect x="338" y="374.11" width="10" height="73.89" fill="#66eed1"/>
+<rect x="352" y="377.96" width="10" height="70.04" fill="#66eed1"/>
+<rect x="366" y="372.63" width="10" height="75.37" fill="#66eed1"/>
+<rect x="380" y="372.85" width="10" height="75.15" fill="#66eed1"/>
+<rect x="394" y="383.52" width="10" height="64.48" fill="#66eed1"/>
+<rect x="408" y="383.59" width="10" height="64.41" fill="#66eed1"/>
+<rect x="422" y="375.84" width="10" height="72.16" fill="#66eed1"/>
+<rect x="436" y="375.73" width="10" height="72.27" fill="#66eed1"/>
+<rect x="450" y="373.89" width="10" height="74.11" fill="#66eed1"/>
+<text x="44" y="485" fill="#eef6ff" font-size="21">Unity peak     180.1 MiB</text>
+<text x="44" y="521" fill="#eef6ff" font-size="21">Process peak     363.7 MiB</text>
+<text x="44" y="574" fill="#a8bbd0" font-size="18">Process working set   /   0–400 MiB</text>
+<polyline points="44.5,702.7 52.6,689.2 59.3,683.6 66.0,627.6 73.0,619.3 79.9,616.5 87.0,612.7 93.8,611.7 100.7,610.7 107.6,609.7 113.1,608.9 120.0,608.3 125.4,608.3 130.9,608.3 136.5,608.3 142.1,608.3 147.7,608.3 153.1,608.3 158.5,608.3 164.1,608.3 169.7,608.3 175.0,608.3 180.6,608.3 187.4,608.3 194.2,608.3 201.1,608.3 208.0,608.3 214.8,608.3 220.2,608.3 225.6,608.3 231.2,608.3 236.9,608.3 242.3,608.3 247.8,608.3 253.1,608.3 258.6,608.3 265.5,607.1 272.2,607.1 279.1,607.1 285.9,607.1 291.5,607.1 297.0,607.1 302.4,607.1 308.0,607.1 313.4,601.7 318.8,599.9 324.4,599.9 329.8,599.9 335.4,599.9 342.1,599.8 349.0,599.7 356.0,599.6 362.7,599.5 369.6,599.3 375.1,599.2 382.1,599.1 387.5,599.0 393.1,599.0 398.5,597.3 404.2,596.9 409.8,596.9 415.3,596.9 420.8,596.9 426.3,601.7 431.9,607.2 437.4,607.2 442.9,607.2 448.5,607.2 454.0,624.6" fill="none" stroke="#66eed1" stroke-width="4"/>
+<text x="44" y="731" fill="#eef6ff" font-size="16">Launch</text>
+<text x="359" y="731" fill="#eef6ff" font-size="16">4.60 s</text>
+<text x="542" y="153" fill="#ffbc6a" font-size="28">1920x1080</text>
+<text x="542" y="217" fill="#eef6ff" font-size="42">1,237 FPS</text>
+<text x="542" y="255" fill="#eef6ff" font-size="21">P95 frame time   1.143 ms</text>
+<text x="542" y="303" fill="#a8bbd0" font-size="18">FPS   /   0–3000   ·   30 frames per bar</text>
+<rect x="542" y="398.67" width="10" height="49.33" fill="#ffbc6a"/>
+<rect x="556" y="395.98" width="10" height="52.02" fill="#ffbc6a"/>
+<rect x="570" y="392.12" width="10" height="55.88" fill="#ffbc6a"/>
+<rect x="584" y="394.64" width="10" height="53.36" fill="#ffbc6a"/>
+<rect x="598" y="394.88" width="10" height="53.12" fill="#ffbc6a"/>
+<rect x="612" y="390.83" width="10" height="57.17" fill="#ffbc6a"/>
+<rect x="626" y="392.11" width="10" height="55.89" fill="#ffbc6a"/>
+<rect x="640" y="389.49" width="10" height="58.51" fill="#ffbc6a"/>
+<rect x="654" y="394.83" width="10" height="53.17" fill="#ffbc6a"/>
+<rect x="668" y="390.17" width="10" height="57.83" fill="#ffbc6a"/>
+<rect x="682" y="389.87" width="10" height="58.13" fill="#ffbc6a"/>
+<rect x="696" y="393.09" width="10" height="54.91" fill="#ffbc6a"/>
+<rect x="710" y="398.21" width="10" height="49.79" fill="#ffbc6a"/>
+<rect x="724" y="393.03" width="10" height="54.97" fill="#ffbc6a"/>
+<rect x="738" y="398.05" width="10" height="49.95" fill="#ffbc6a"/>
+<rect x="752" y="399.24" width="10" height="48.76" fill="#ffbc6a"/>
+<rect x="766" y="401.88" width="10" height="46.12" fill="#ffbc6a"/>
+<rect x="780" y="397.23" width="10" height="50.77" fill="#ffbc6a"/>
+<rect x="794" y="395.16" width="10" height="52.84" fill="#ffbc6a"/>
+<rect x="808" y="398.85" width="10" height="49.15" fill="#ffbc6a"/>
+<rect x="822" y="401.98" width="10" height="46.02" fill="#ffbc6a"/>
+<rect x="836" y="399.51" width="10" height="48.49" fill="#ffbc6a"/>
+<rect x="850" y="400.53" width="10" height="47.47" fill="#ffbc6a"/>
+<rect x="864" y="398.52" width="10" height="49.48" fill="#ffbc6a"/>
+<rect x="878" y="401.13" width="10" height="46.87" fill="#ffbc6a"/>
+<rect x="892" y="400.93" width="10" height="47.07" fill="#ffbc6a"/>
+<rect x="906" y="398.47" width="10" height="49.53" fill="#ffbc6a"/>
+<rect x="920" y="399.22" width="10" height="48.78" fill="#ffbc6a"/>
+<rect x="934" y="391.21" width="10" height="56.79" fill="#ffbc6a"/>
+<rect x="948" y="395.57" width="10" height="52.43" fill="#ffbc6a"/>
+<text x="542" y="485" fill="#eef6ff" font-size="21">Unity peak     180.0 MiB</text>
+<text x="542" y="521" fill="#eef6ff" font-size="21">Process peak     364.1 MiB</text>
+<text x="542" y="574" fill="#a8bbd0" font-size="18">Process working set   /   0–400 MiB</text>
+<polyline points="542.0,704.3 547.9,689.5 553.3,684.9 558.7,669.9 564.2,621.1 569.7,618.9 575.1,614.7 581.8,612.3 588.6,611.2 595.2,610.2 601.8,609.2 607.3,608.4 614.1,608.2 619.5,608.2 624.9,608.2 630.2,608.2 635.5,608.2 641.0,608.2 646.5,608.2 651.8,608.2 657.3,608.2 662.6,608.2 667.8,608.2 673.1,608.2 678.6,608.2 685.3,608.2 691.0,608.2 697.2,608.2 702.5,608.2 707.8,608.2 713.1,608.2 718.5,608.2 723.9,608.2 729.3,608.2 734.6,608.2 740.0,608.2 746.7,608.2 753.3,607.1 760.0,607.0 766.6,607.0 773.2,607.0 778.7,607.0 784.1,607.0 789.6,607.0 794.8,607.0 800.3,602.9 805.7,602.0 813.7,602.0 819.0,602.0 825.7,601.9 832.4,601.8 839.1,601.7 845.9,601.6 852.6,601.5 859.4,601.4 866.0,601.3 871.2,601.3 876.5,601.2 881.8,601.1 887.2,601.1 892.6,601.1 898.0,597.4 904.7,596.8 911.5,596.8 918.1,596.8 925.0,596.8 931.7,606.6 938.5,609.4 945.2,609.4 952.0,609.4" fill="none" stroke="#ffbc6a" stroke-width="4"/>
+<text x="542" y="731" fill="#eef6ff" font-size="16">Launch</text>
+<text x="857" y="731" fill="#eef6ff" font-size="16">4.70 s</text>
+<text x="40" y="777" fill="#a8bbd0" font-size="19">NVIDIA GeForce RTX 3060   /   Unity 6000.6.3f1   /   GPU readback included</text>
+</svg>
